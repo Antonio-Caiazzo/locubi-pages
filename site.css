@@ -1,0 +1,27 @@
+:root{color-scheme:light dark;--paper:#f7f7f3;--ink:#19392f;--muted:#465e54;--rule:#ccd6ce;--accent:#925824;--button:#294c40}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(1100px,90%);font:1.07rem/1.65 system-ui,sans-serif;background:var(--paper);color:var(--ink);overflow-wrap:anywhere}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header,footer,nav,.brand{display:flex;align-items:center;gap:0 1.15rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:1.3rem 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:1.6rem;letter-spacing:-.05em;font-weight:720;gap:.45rem;text-decoration:none}
+img{border-radius:24%}
+nav a,footer a{display:inline-flex;align-items:center;min-height:44px;font-size:.95rem;text-decoration:none}
+[aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px}
+main{max-width:740px;margin:clamp(2rem,7vw,5rem) auto 5rem}
+h1{font:500 clamp(2.4rem,6.6vw,4.4rem)/1.07 Georgia,serif;letter-spacing:-.045em;margin:.25em 0;hyphens:auto}
+h2{font-size:1.34rem;line-height:1.32;letter-spacing:-.02em;margin:0 0 .45rem}
+p{margin:.5em 0;color:var(--muted)}
+.intro{font-size:1.22rem;margin-bottom:2rem}
+small{font-size:.89rem;letter-spacing:.03em;color:var(--accent);font-weight:650}
+section{padding:1.6em 0 1.3em;border-top:1px solid var(--rule)}
+.action{display:inline-block;padding:.8rem 1.4rem;border-radius:2rem;background:var(--button);color:white;text-decoration:none;font-weight:600;margin:.55em 0}
+.action:hover{color:white;background:#386453}
+aside{padding:1rem 1.35rem;border-left:4px solid #d1a577;margin:1.25rem 0 1.75rem;background:#d1a57716}
+footer{border-block:1px solid var(--rule);margin-bottom:2rem}
+.skip{position:absolute;top:-200px;background:var(--paper);padding:.75rem}
+.skip:focus{top:0}
+@media(max-width:700px){header{display:block}nav{gap:0 .9rem}main{margin-bottom:2rem}body{font-size:1rem}.intro{font-size:1.1rem}}
+@media(prefers-color-scheme:dark){:root{--ink:#f7f7f3;--muted:#c0d0c8;--rule:#40534a;--paper:#101714;--accent:#e2b88b;--button:#366953}}
